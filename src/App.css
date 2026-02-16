@@ -1,0 +1,63 @@
+#root {
+  background-color: #1c2a49;;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+body{
+  background-color: #0B1120;
+}
+.business_card{
+  color: #E0F2FE;
+  background-color:#1c2a49;
+  width: 250px;       /* Adjust size for your card */
+  height: 600px;      /* Same as width = square */
+  overflow: hidden;
+  border: 2px;;
+  border-color:#0EA5E9 ;
+}
+.profile{ 
+  max-width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+.logos{
+  height: 2em;
+  padding: 1.5em;
+}
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
