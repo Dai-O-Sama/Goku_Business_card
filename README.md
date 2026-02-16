@@ -31,7 +31,6 @@ It demonstrates component structure, styling, layout, and responsive design usin
 
 ## 📷 Screenshot
 
-(Add a screenshot here)
 ![Goku's Business Card Screenshot](/public/Goku_Business_card.png)
 ---
 
